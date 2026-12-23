@@ -1,0 +1,10 @@
+name: ara3940
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tax Year Planner — financial planner for taxes & filing with adjustable goals, deadlines and priorities (ARA 3940, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3940:
+    main: src/main.cr
