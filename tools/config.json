@@ -1,0 +1,33 @@
+{
+ "n": 3940,
+ "name": "Tax Year Planner",
+ "function": "financial planner for taxes & filing with adjustable goals, deadlines and priorities",
+ "palette": "#e2e8f0",
+ "layout": "dial",
+ "port": 39400,
+ "defaults": [
+  8000.0,
+  2000.0,
+  500.0,
+  12.0
+ ],
+ "result": [
+  6000.0,
+  500.0,
+  8000.0,
+  25.0
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L104 44 L88 98 H32 L16 44Z\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"8\"/></svg>"
+}
